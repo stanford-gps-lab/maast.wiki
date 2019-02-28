@@ -11,6 +11,6 @@ In addition to the `master` branch, there are 2 other branches of note:
  - `development`: the standard development branch for MAAST
  - `v2-development`: the equivalent development branch, but for the v2 rewrite.
 
-The *v2* rewrite is going to be fairly significant, therefore, to enable simultaneous continued development on *v1* as needed without being impacted by the *v2* rewrite, a separate development branch dedicated for development has been created.
+The **v2** rewrite is going to be fairly significant, therefore, to enable simultaneous continued development on **v1** as needed without being impacted by the **v2** rewrite, a separate development branch dedicated for development has been created.
 
-To keep these elements separated, all topic branches relevant to the *v2* development should start with `v2-` for clarity.
+To keep these elements separated, all topic branches relevant to the **v2** development should start with `v2-` for clarity.
